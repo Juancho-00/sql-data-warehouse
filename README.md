@@ -133,3 +133,9 @@ sql-data-warehouse-project/
 
 Este proyecto está bajo la licencia [MIT](LICENSE). Puedes usar, modificar y compartir este proyecto libremente, siempre y cuando se cite la fuente adecuadamente.
 
+---
+
+## 👤 Autor
+
+**Juan Pablo Quintero**, Data Engineer | Analytics Engineer
+[Portafolio](https://juancho-00.github.io) · [LinkedIn](https://www.linkedin.com/in/juan-quintero-/) · [GitHub](https://github.com/Juancho-00)
